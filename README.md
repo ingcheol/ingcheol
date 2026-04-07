@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## 백준 티어 넣어주세요
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=Solved.ac계정Id)](https://solved.ac/Solved.ac계정Id/)
